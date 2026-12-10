@@ -1,6 +1,8 @@
 
 
+// import 'package:flutter1/home_page.dart';
 import 'package:material_ui/material_ui.dart';
+import 'home_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,11 +14,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Scaffold(
-        body: Center(
-          child: Text("This is my first Flutter application"),
-        ),
-      ),
+      home: HomePage()
     );
   }
 }
